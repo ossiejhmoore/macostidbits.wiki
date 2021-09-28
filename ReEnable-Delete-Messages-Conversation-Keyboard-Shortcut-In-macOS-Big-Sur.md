@@ -26,9 +26,7 @@ You can restore the previously available shortcut for deleting a conversation by
 
 The next problem is that, by default, Big Sur does not let you navigate between the buttons of confirmation dialogs using the keyboard. Here is how to change this.
 
-- Open `System Preferences` then `Keyboard`.
-- Click on the `Shortcuts` tab.
-- At the bottom of the window, check the checkbox for `Use keyboard navigation to move focus between controls.`
+> [Restore Ability to Navigate Confirmation Dialogs Using the Keyboard](https://github.com/ossiejhmoore/macostidbits/wiki/Restore-Ability-to-Navigate-Confirmation-Dialogs-Using-the-Keyboard)
 
 # The Next (Unsolved) Problem
 
