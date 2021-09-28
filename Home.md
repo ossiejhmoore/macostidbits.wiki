@@ -1,1 +1,1 @@
-Welcome to the macostidbits wiki!
+Look or search over there for articles. I don't plan on updating this home page with links --> 
