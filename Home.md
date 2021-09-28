@@ -1,1 +1,1 @@
-Look or search over there for articles. I don't plan on updating this home page with links --> 
+I don't plan on updating this home page with links, look or search the side bar for content.
